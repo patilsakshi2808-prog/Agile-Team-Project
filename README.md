@@ -15,4 +15,4 @@ T.Y.B.Sc. (CS) Agile Process practical using Scrum.
 - Markdown for documentation
 ## Branching Strategy
 - `main`: stable code
-- `feature/*`: individual features, merged by pull request
+- `feature/*`: individual features, merged by pull request  
